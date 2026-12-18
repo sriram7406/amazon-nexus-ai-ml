@@ -1,0 +1,13 @@
+product_price,delivery_days,customer_rating,previous_returns,product_category,returned
+1200,2,5,0,Electronics,0
+2500,7,2,3,Fashion,1
+800,3,4,0,Home,0
+3500,8,1,4,Electronics,1
+1500,2,5,0,Fashion,0
+2200,6,2,2,Home,1
+900,3,4,1,Electronics,0
+4000,9,1,5,Fashion,1
+1100,2,5,0,Home,0
+3000,7,2,3,Electronics,1
+1800,4,4,0,Fashion,0
+2700,8,1,4,Home,1
