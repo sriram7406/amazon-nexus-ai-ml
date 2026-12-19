@@ -1,0 +1,9 @@
+
+import { SkillRegistry } from "@future-agi/omega-core";
+import { scaffoldSkills } from "./skills.js";
+
+export const skillRegistry = new SkillRegistry();
+
+for (const item of scaffoldSkills) {
+  skillRegistry.register(item);
+}

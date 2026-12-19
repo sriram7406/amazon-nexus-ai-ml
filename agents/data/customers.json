@@ -1,0 +1,8 @@
+{
+  "customers": [
+    { "id": "CUST-001", "name": "Acme Retail", "segment": "Enterprise", "ltvScore": 95, "ordersCount": 42, "avgOrderValue": 1250, "supportTickets": 2, "churnRisk": "low" },
+    { "id": "CUST-002", "name": "Beta Corp", "segment": "Mid-Market", "ltvScore": 60, "ordersCount": 12, "avgOrderValue": 450, "supportTickets": 5, "churnRisk": "medium" },
+    { "id": "CUST-003", "name": "Gamma LLC", "segment": "SMB", "ltvScore": 25, "ordersCount": 3, "avgOrderValue": 150, "supportTickets": 8, "churnRisk": "high" },
+    { "id": "CUST-004", "name": "Delta Stores", "segment": "Enterprise", "ltvScore": 88, "ordersCount": 35, "avgOrderValue": 980, "supportTickets": 1, "churnRisk": "low" }
+  ]
+}

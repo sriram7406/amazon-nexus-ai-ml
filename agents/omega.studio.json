@@ -1,0 +1,11 @@
+{
+  "name": "NexusAI",
+  "entries": [
+    {
+      "id": "nexusai-agent-orchestrator",
+      "kind": "agent",
+      "module": "./studio-agent.ts",
+      "export": "agent"
+    }
+  ]
+}

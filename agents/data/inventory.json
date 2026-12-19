@@ -1,0 +1,8 @@
+{
+  "inventory": [
+    { "sku": "SKU-PROD-101", "name": "Smart Hub X", "stockLevel": 180, "reorderThreshold": 200, "daysOfSupply": 12, "stockStatus": "low_stock", "reorderRecommended": true },
+    { "sku": "SKU-PROD-102", "name": "SecureCam Pro", "stockLevel": 620, "reorderThreshold": 150, "daysOfSupply": 45, "stockStatus": "optimal", "reorderRecommended": false },
+    { "sku": "SKU-PROD-103", "name": "EcoTherm Standard", "stockLevel": 90, "reorderThreshold": 100, "daysOfSupply": 18, "stockStatus": "low_stock", "reorderRecommended": true },
+    { "sku": "SKU-PROD-104", "name": "Legacy Link 1", "stockLevel": 1400, "reorderThreshold": 100, "daysOfSupply": 310, "stockStatus": "overstock", "reorderRecommended": false }
+  ]
+}

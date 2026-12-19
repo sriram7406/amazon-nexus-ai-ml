@@ -1,0 +1,7 @@
+{
+  "returns": [
+    { "returnId": "RET-901", "sku": "SKU-PROD-104", "category": "Accessories", "reason": "Defective / Does not power on", "returnRatePercentage": 14.5, "estimatedLoss": 2250, "rootCause": "Substandard power adapter batch from supplier B." },
+    { "returnId": "RET-902", "sku": "SKU-PROD-103", "category": "Climate", "reason": "Difficult installation / UI complexity", "returnRatePercentage": 8.2, "estimatedLoss": 4100, "rootCause": "Unclear setup documentation and missing quick-start guide." },
+    { "returnId": "RET-903", "sku": "SKU-PROD-101", "category": "IoT", "reason": "Compatibility issue with older routers", "returnRatePercentage": 3.1, "estimatedLoss": 1800, "rootCause": "Wi-Fi 6 protocol edge case on legacy firmware." }
+  ]
+}

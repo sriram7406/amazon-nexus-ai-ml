@@ -1,0 +1,8 @@
+{
+  "products": [
+    { "sku": "SKU-PROD-101", "name": "Smart Hub X", "category": "IoT", "margin": 0.45, "monthlySales": 1200, "conversionRate": 0.038, "rating": 4.6, "performanceTier": "top" },
+    { "sku": "SKU-PROD-102", "name": "SecureCam Pro", "category": "Security", "margin": 0.52, "monthlySales": 850, "conversionRate": 0.029, "rating": 4.4, "performanceTier": "top" },
+    { "sku": "SKU-PROD-103", "name": "EcoTherm Standard", "category": "Climate", "margin": 0.28, "monthlySales": 310, "conversionRate": 0.012, "rating": 3.8, "performanceTier": "stable" },
+    { "sku": "SKU-PROD-104", "name": "Legacy Link 1", "category": "Accessories", "margin": 0.15, "monthlySales": 45, "conversionRate": 0.005, "rating": 3.1, "performanceTier": "underperforming" }
+  ]
+}
