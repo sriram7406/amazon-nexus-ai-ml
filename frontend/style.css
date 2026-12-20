@@ -1,0 +1,356 @@
+/* =========================================================
+   AMAZON NEXUSAI — COMPLETE DESIGN SYSTEM
+   Theme: Warm cream + Amazon charcoal + amber
+   =========================================================
+
+   COLOUR CUSTOMIZATION GUIDE:
+   --page-bg             Main page background
+   --card-bg             Cards and content panels
+   --sidebar-bg          Sidebar background
+   --sidebar-text        Sidebar main text
+   --sidebar-muted       Sidebar secondary text
+   --sidebar-hover       Sidebar hover background
+   --sidebar-active      Selected sidebar item
+   --text-primary        Main headings and important values
+   --text-secondary      Descriptions and supporting text
+   --border-color        Borders and dividers
+   --accent-amber        Primary buttons and highlights
+   --accent-blue         Links and informational accents
+
+   Status colours:
+   --success-*           Successful operations
+   --warning-*           Warnings and predicted risks
+   --critical-*          Errors and critical incidents
+   --info-*              Informational messages
+
+   Change colours ONLY in Section 1.
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   1. COLOUR PALETTE
+   --------------------------------------------------------- */
+
+:root {
+
+    /* PAGE AND CARD SURFACES */
+    --page-bg: #F1E9D2;
+    --card-bg: #cea968;
+
+    /* SIDEBAR NAVIGATION */
+    --sidebar-bg: #E8DEC3;
+    --sidebar-text: #131921;
+    --sidebar-muted: #000000;
+    --sidebar-hover: #DFD2B0;
+    --sidebar-active: #9ec1ec;
+
+    /* MAIN TYPOGRAPHY */
+    --text-primary: #131921;
+    --text-secondary: #393d3d;
+
+    /* BORDERS */
+    --border-color: #DCD3BC;
+
+    /* AMAZON BRAND ACCENTS */
+    --accent-amber: #FF9900;
+    --accent-amber-hover: #E47911;
+    --accent-blue: #007185;
+
+    /* SUCCESS STATUS */
+    --success-bg: #467954;
+    --success-text: #ffffff;
+    --success-border: #B7DFC2;
+
+    /* WARNING STATUS */
+    --warning-bg: #e75318;
+    --warning-text: #ffffff;
+    --warning-border: #F5D5A8;
+
+    /* CRITICAL STATUS */
+    --critical-bg: #FCE8E6;
+    --critical-text: #ffffff;
+    --critical-border: #F2B8B5;
+
+    /* INFORMATION STATUS */
+    --info-bg: #E7F3F5;
+    --info-text: #ffffff;
+    --info-border: #B8DDE2;
+}
+
+
+/* ---------------------------------------------------------
+   2. FONT
+   --------------------------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+
+/* ---------------------------------------------------------
+   3. MAIN PAGE
+   --------------------------------------------------------- */
+
+.stApp {
+    background-color: var(--page-bg);
+    color: var(--text-primary);
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Main page headings */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    color: var(--text-primary);
+    font-weight: 650;
+    letter-spacing: -0.4px;
+}
+
+/* Main page paragraph text */
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] li {
+    color: var(--text-secondary);
+}
+
+/* Links */
+[data-testid="stMain"] a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+/* ---------------------------------------------------------
+   4. SIDEBAR
+   --------------------------------------------------------- */
+
+/* Sidebar background */
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar-bg);
+    border-right: 1px solid var(--border-color);
+}
+
+/* Sidebar headings */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--sidebar-text);
+}
+
+/* Sidebar supporting text */
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: var(--sidebar-muted);
+}
+
+/* Navigation item spacing */
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+/* Unselected navigation text */
+[data-testid="stSidebar"] [data-testid="stRadio"] label p {
+    color: var(--sidebar-muted);
+    font-weight: 500;
+}
+
+/* Navigation hover */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background-color: var(--sidebar-hover);
+}
+
+/* Navigation hover text */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover p {
+    color: var(--sidebar-text);
+}
+
+/* Selected navigation item */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+    background-color: var(--sidebar-active);
+    border-left: 4px solid var(--accent-amber);
+}
+
+/* Selected navigation text */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) p {
+    color: #000000;
+    font-weight: 600;
+}
+
+
+/* ---------------------------------------------------------
+   5. METRIC CARDS
+   --------------------------------------------------------- */
+
+/* Metric card surface */
+[data-testid="stMetric"] {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+/* Metric values */
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] div {
+    color: var(--text-primary);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+
+/* ---------------------------------------------------------
+   6. BUTTONS
+   --------------------------------------------------------- */
+
+/* Normal button */
+.stButton > button,
+.stFormSubmitButton > button {
+    background-color: var(--accent-amber);
+    color: var(--text-primary);
+    border: 1px solid var(--accent-amber);
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+/* Button hover */
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: var(--accent-amber-hover);
+    border-color: var(--accent-amber-hover);
+    color: #FFFFFF;
+}
+
+/* Button text */
+.stButton > button p,
+.stFormSubmitButton > button p {
+    color: inherit;
+}
+
+
+/* ---------------------------------------------------------
+   7. INPUT FIELDS
+   --------------------------------------------------------- */
+
+/* Text input */
+.stTextInput input,
+.stTextArea textarea {
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+/* Dropdown */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+}
+
+/* Input labels */
+[data-testid="stMain"] .stTextInput label,
+[data-testid="stMain"] .stTextArea label,
+[data-testid="stMain"] .stSelectbox label {
+    color: var(--text-secondary);
+}
+
+
+/* ---------------------------------------------------------
+   8. STATUS BANNERS
+   Each status has its OWN background and text colour.
+   --------------------------------------------------------- */
+
+/* Common alert shape */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+/* Information banner */
+[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) {
+    background-color: var(--info-bg);
+    border-color: var(--info-border);
+}
+
+[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) p {
+    color: var(--info-text);
+}
+
+/* Success banner */
+[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) {
+    background-color: var(--success-bg);
+    border-color: var(--success-border);
+}
+
+[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) p {
+    color: var(--success-text);
+}
+
+/* Warning banner */
+[data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) {
+    background-color: var(--warning-bg);
+    border-color: var(--warning-border);
+}
+
+[data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) p {
+    color: var(--warning-text);
+}
+
+/* Critical/error banner */
+[data-testid="stAlert"]:has([data-testid="stAlertContentError"]) {
+    background-color: var(--critical-bg);
+    border-color: var(--critical-border);
+}
+
+[data-testid="stAlert"]:has([data-testid="stAlertContentError"]) p {
+    color: var(--critical-text);
+}
+
+
+/* ---------------------------------------------------------
+   9. DATA TABLES
+   --------------------------------------------------------- */
+
+[data-testid="stDataFrame"] {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+
+/* ---------------------------------------------------------
+   10. DIVIDERS
+   --------------------------------------------------------- */
+
+hr {
+    border-color: var(--border-color);
+}
+
+
+/* ---------------------------------------------------------
+   11. SUBTLE CARD HOVER
+   --------------------------------------------------------- */
+
+[data-testid="stMetric"]:hover {
+    border-color: #000000;
+    transition: border-color 0.2s ease;
+}
+
+/* Change only Intelligence Command Center text */
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #000000 !important;
+}
